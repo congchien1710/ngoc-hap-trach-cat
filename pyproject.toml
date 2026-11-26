@@ -1,0 +1,9 @@
+[project]
+name = "ngoc-hap-trach-cat"
+version = "1.0.0"
+description = "Hệ thống Tư vấn Trạch Cát & Hành sự theo 83 Vụ Ngọc Hạp Thông Thư"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

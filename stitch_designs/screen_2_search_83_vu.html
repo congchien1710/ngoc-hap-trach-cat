@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&amp;family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{colors:{canvas:"#FAF6EE",surface:"#FFFDF9","surface-subtle":"#F3ECE0","border-bamboo":"#E6DEC8",ink:"#1F1A17","ink-secondary":"#5C5148","seal-red":"#B4232A","imperial-gold":"#C5942C","auspicious-jade":"#236B52","warm-amber":"#B76E1E",primary:"#B4232A","on-primary":"#FFFDF9","on-surface":"#1F1A17","on-surface-variant":"#5C5148"},fontFamily:{headline:["'Noto Serif'","serif"],body:["'Be Vietnam Pro'","sans-serif"]}}}}</script></head><body class="bg-canvas font-body text-ink antialiased selection:bg-seal-red selection:text-white"><header class="fixed top-0 w-full z-50 bg-canvas/90 backdrop-blur-xl shadow-[0_1px_12px_rgba(31,26,23,0.06)]"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-6"><div class="flex items-center gap-3 shrink-0"><div class="w-10 h-10 rounded-sm bg-seal-red flex items-center justify-center shadow-[inset_0_0_0_1px_rgba(255,255,255,0.2)]"><span class="font-headline text-on-primary text-base font-bold tracking-widest">CÁT</span></div><div class="flex flex-col"><div class="flex items-center gap-1.5"><span class="font-headline font-bold text-base text-ink tracking-wide">NGỌC HẠP TRẠCH CÁT</span><span class="text-xs text-imperial-gold font-serif">✦</span></div><span class="text-[11px] text-ink-secondary tracking-wider uppercase font-medium">Lịch số &amp; Khởi sự Á Đông</span></div></div><nav class="hidden xl:flex items-center gap-8" data-active-classes="text-seal-red font-semibold relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:right-0 after:h-[2px] after:bg-seal-red after:rounded-full"><a class="text-sm text-ink-secondary hover:text-ink transition-colors pb-1" data-path="lich-van-nien" href="#">Lịch Vạn Niên</a><a class="text-sm text-ink-secondary hover:text-ink transition-colors pb-1" data-path="tra-cuu-83-vu" href="#">Tra cứu 83 Vụ</a><a class="text-sm text-ink-secondary hover:text-ink transition-colors pb-1" data-path="tham-dinh-tuoi" href="#">Thẩm định Tuổi</a><a class="text-sm text-ink-secondary hover:text-ink transition-colors pb-1" data-path="ho-so-gia-dao" href="#">Hồ sơ Gia đạo</a></nav><div class="flex items-center gap-3 shrink-0"><div class="hidden md:flex items-center gap-3 pl-3.5 pr-2 py-1.5 rounded-full bg-surface-subtle/80 hover:bg-surface-subtle transition-all cursor-pointer shadow-[0_1px_4px_rgba(31,26,23,0.04)]"><div class="flex flex-col text-right"><span class="text-xs font-medium text-ink">Gia chủ: Nguyễn Minh Quân</span><span class="text-[10px] text-ink-secondary tracking-tight font-serif">Nhâm Thân 1992 · Kiếm Phong Kim · Cung Cấn</span></div><span class="material-symbols-outlined text-[16px] text-imperial-gold">expand_more</span></div><div class="w-8 h-8 rounded-full bg-seal-red flex items-center justify-center shrink-0 shadow-[0_2px_6px_rgba(180,35,42,0.25)]"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-canvas min-h-screen"><div class="flex flex-col w-full">
+<!-- Subtle Ornamental Ambient Glow -->
+<div class="relative w-full overflow-hidden">
+<div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[900px] h-96 bg-gradient-to-b from-imperial-gold/10 via-seal-red/5 to-transparent blur-3xl pointer-events-none -z-10"></div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-8">
+<!-- 1. BREADCRUMB & HEADER -->
+<section class="flex flex-col gap-5 pb-6">
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-ink-secondary">
+<a class="hover:text-seal-red transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[15px]">temple_buddhist</span>
+            Trang chủ
+          </a>
+<span class="text-ink-secondary/40 font-serif">/</span>
+<a class="hover:text-seal-red transition-colors" href="#">Tra cứu 83 Vụ Khởi Sự</a>
+<span class="text-ink-secondary/40 font-serif">/</span>
+<span class="font-medium text-ink bg-surface-subtle px-2.5 py-0.5 rounded-full shadow-[0_1px_2px_rgba(0,0,0,0.04)]">
+            Vụ #46: Khai thị khai trương
+          </span>
+</nav>
+<!-- Title & Utility Bar -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+<div class="space-y-2 max-w-3xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-imperial-gold/15 text-imperial-gold text-[11px] font-semibold tracking-widest uppercase">
+<span class="w-1.5 h-1.5 rounded-full bg-imperial-gold animate-pulse"></span>
+              Khâm Thiên Giám Điển Khảo · Thần Sa Cát Hung Kỷ Thực
+            </div>
+<h1 class="font-headline font-bold text-3xl sm:text-4xl text-ink tracking-tight flex items-center gap-3">
+              Tra Cứu Chuyên Sâu 83 Vụ
+              <span class="text-imperial-gold text-2xl font-serif">✦</span>
+</h1>
+<p class="font-headline italic text-sm sm:text-base text-ink-secondary leading-relaxed">
+              Thuật trạch cát nguyên bản từ Khâm Thiên Giám &amp; Ngọc Hạp Thông Thư, chuẩn hóa thuật toán tính điểm cát hung đa tầng theo bản mệnh thời không.
+            </p>
+</div>
+<!-- Quick Action Buttons -->
+<div class="flex flex-wrap items-center gap-3 shrink-0">
+<button class="group inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-surface hover:bg-surface-subtle text-xs font-medium text-ink transition-all shadow-sm hover:shadow active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px] text-seal-red group-hover:scale-110 transition-transform">menu_book</span>
+<span>Hướng Dẫn Thuật Toán 83 Vụ</span>
+</button>
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-seal-red hover:bg-seal-red/90 text-on-primary text-xs font-semibold tracking-wide transition-all shadow-[0_4px_14px_rgba(180,35,42,0.25)] hover:shadow-[0_6px_20px_rgba(180,35,42,0.35)] active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px]">download_for_offline</span>
+<span>Xuất Văn Bản Trạch Nhật (PDF)</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 2. MAIN WORKSPACE (2 COLUMNS: ~340px : 1fr) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start pt-2">
+<!-- ================= LEFT COLUMN: FILTER SIDEBAR ================= -->
+<aside class="lg:col-span-4 xl:col-span-4 lg:sticky lg:top-24 space-y-6">
+<div class="bg-surface rounded-xl p-6 shadow-md relative overflow-hidden">
+<!-- Ornamental corner triện accents -->
+<div class="absolute top-0 right-0 w-16 h-16 pointer-events-none opacity-40">
+<svg class="w-full h-full text-imperial-gold" fill="none" viewbox="0 0 64 64">
+<path d="M64 0 L64 24 L60 24 L60 4 L40 4 L40 0 Z" fill="currentColor"></path>
+<path d="M52 12 L52 24 L48 24 L48 16 L40 16 L40 12 Z" fill="currentColor"></path>
+</svg>
+</div>
+<div class="absolute bottom-0 left-0 w-16 h-16 pointer-events-none opacity-40 rotate-180">
+<svg class="w-full h-full text-imperial-gold" fill="none" viewbox="0 0 64 64">
+<path d="M64 0 L64 24 L60 24 L60 4 L40 4 L40 0 Z" fill="currentColor"></path>
+<path d="M52 12 L52 24 L48 24 L48 16 L40 16 L40 12 Z" fill="currentColor"></path>
+</svg>
+</div>
+<!-- Sidebar Title -->
+<div class="flex items-center gap-3 pb-5 mb-5 bg-gradient-to-r from-surface to-surface-subtle rounded-lg p-2.5">
+<div class="w-9 h-9 rounded-lg bg-seal-red/10 text-seal-red flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">explore</span>
+</div>
+<div class="flex flex-col">
+<h2 class="font-headline font-bold text-sm tracking-wide text-ink">Thiết Lập Bộ Lọc Trạch Cát</h2>
+<span class="text-[10px] text-ink-secondary font-serif">Định thời tuyển thời khắc theo chân truyền</span>
+</div>
+</div>
+<!-- Form Content -->
+<div class="space-y-5">
+<!-- Mục 1: Nhóm Công Việc Khởi Sự -->
+<div class="space-y-1.5">
+<label class="block text-[11px] font-semibold text-ink uppercase tracking-wider">
+                  1. Nhóm Công Việc Khởi Sự (7 Nhóm)
+                </label>
+<div class="relative">
+<select class="w-full pl-3 pr-8 py-2.5 rounded-lg bg-surface-subtle text-xs text-ink font-medium focus:outline-none focus:ring-2 focus:ring-seal-red/30 appearance-none shadow-sm cursor-pointer">
+<option selected="">Nhóm V: Thương Mại &amp; Giao Thương</option>
+<option>Nhóm I: Hôn Sự &amp; Nạp Thái</option>
+<option>Nhóm II: Xây Dựng &amp; Động Thổ</option>
+<option>Nhóm III: An Táng &amp; Tế Tự</option>
+<option>Nhóm IV: Xuất Hành &amp; Cầu Tài</option>
+<option>Nhóm VI: Quan Lộc &amp; Nhậm Chức</option>
+<option>Nhóm VII: Trị Bệnh &amp; Cầu Tự</option>
+</select>
+<span class="material-symbols-outlined text-[18px] text-ink-secondary absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none">unfold_more</span>
+</div>
+</div>
+<!-- Mục 2: Tiêu Loại Điển Tịch -->
+<div class="space-y-2">
+<label class="block text-[11px] font-semibold text-ink uppercase tracking-wider">
+                  2. Tiêu Loại Điển Tịch (83 Vụ)
+                </label>
+<div class="relative">
+<select class="w-full pl-3 pr-8 py-2.5 rounded-lg bg-surface-subtle text-xs text-ink font-semibold focus:outline-none focus:ring-2 focus:ring-seal-red/30 appearance-none shadow-sm cursor-pointer">
+<option selected="">Vụ #46: Khai thị khai trương (Mở tiệm, xưởng)</option>
+<option>Vụ #47: Lập khế ước &amp; Giao dịch đại ngạch</option>
+<option>Vụ #48: Nạp tài khố (Mở két, gom tài)</option>
+<option>Vụ #49: Xuất hóa vật (Khai vận hàng hóa)</option>
+</select>
+<span class="material-symbols-outlined text-[18px] text-ink-secondary absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none">expand_more</span>
+</div>
+<!-- Cổ tịch Chú Giải Box -->
+<div class="p-3.5 rounded-lg bg-surface-subtle/80 space-y-1.5 shadow-[inset_0_1px_3px_rgba(0,0,0,0.03)]">
+<div class="flex items-center gap-1.5 text-imperial-gold font-headline font-semibold text-[11px]">
+<span class="material-symbols-outlined text-[14px]">auto_stories</span>
+<span>Ngọc Hạp Thông Thư Ký Sự</span>
+</div>
+<p class="font-headline italic text-[11px] leading-relaxed text-ink-secondary">
+                    "Khai thị tối kỵ <span class="font-semibold text-seal-red">Phá, Bế nhật</span>. Hỷ <span class="font-semibold text-auspicious-jade">Khai, Thành, Mãn nhật</span>. Đắc Kim Quỹ, Thiên Đức, Nguyệt Ân phụ trì, tài nguyên quảng tiến vạn cổ trường xuân."
+                  </p>
+</div>
+</div>
+<!-- Mục 3: Khung Thời Gian Khởi Sự -->
+<div class="space-y-2">
+<div class="flex items-center justify-between">
+<label class="block text-[11px] font-semibold text-ink uppercase tracking-wider">
+                    3. Khung Thời Gian Khởi Sự
+                  </label>
+<span class="text-[10px] text-imperial-gold font-serif">Tháng Canh Tý · Năm Bính Ngọ</span>
+</div>
+<div class="relative">
+<input class="w-full pl-9 pr-3 py-2 rounded-lg bg-surface-subtle text-xs font-semibold text-ink focus:outline-none shadow-sm cursor-pointer font-body" readonly="" type="text" value="01/12/2026 – 31/12/2026"/>
+<span class="material-symbols-outlined text-[18px] text-ink-secondary absolute left-2.5 top-1/2 -translate-y-1/2">calendar_month</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex-1 py-1 text-[11px] font-medium text-ink-secondary bg-surface-subtle hover:bg-canvas rounded transition-colors text-center shadow-sm" type="button">
+                    15 ngày tới
+                  </button>
+<button class="flex-1 py-1 text-[11px] font-medium text-seal-red bg-seal-red/10 rounded transition-colors text-center font-semibold" type="button">
+                    Trọn tháng 12
+                  </button>
+</div>
+</div>
+<!-- Mục 4: Hồ Sơ Gia Chủ Thụ Lộc -->
+<div class="space-y-1.5">
+<label class="block text-[11px] font-semibold text-ink uppercase tracking-wider">
+                  4. Bản Mệnh Chủ Sự
+                </label>
+<div class="p-3 rounded-lg bg-gradient-to-br from-surface to-surface-subtle shadow-sm flex items-center justify-between gap-3">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-8 h-8 rounded-full bg-auspicious-jade/10 text-auspicious-jade flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[16px]">account_circle</span>
+</div>
+<div class="min-w-0">
+<p class="text-xs font-bold text-ink truncate">Nguyễn Minh Quân</p>
+<p class="text-[10px] text-ink-secondary font-serif">Nhâm Thân 1992 · Kiếm Phong Kim</p>
+</div>
+</div>
+<button class="shrink-0 text-[10px] font-semibold text-seal-red hover:underline py-1 px-2 rounded hover:bg-seal-red/5" type="button">
+                    Đổi hồ sơ
+                  </button>
+</div>
+</div>
+<!-- Mục 5: Quy Tắc Lọc Nghiêm Ngặt (Switches) -->
+<div class="space-y-3 pt-2">
+<label class="block text-[11px] font-semibold text-ink uppercase tracking-wider">
+                  5. Hàng Rào Tránh Kỵ Nghiêm Ngặt
+                </label>
+<!-- Toggle 1: Tự động ẩn ngày Đại Kỵ -->
+<label class="flex items-start justify-between gap-3 cursor-pointer group">
+<div class="flex flex-col">
+<span class="text-xs font-medium text-ink group-hover:text-seal-red transition-colors">Ẩn ngày Bách Kỵ</span>
+<span class="text-[10px] text-ink-secondary">Tam Nương, Nguyệt Kỵ, Sát Chủ, Thụ Tử</span>
+</div>
+<div class="relative shrink-0 mt-0.5">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-ink-secondary/20 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-auspicious-jade"></div>
+</div>
+</label>
+<!-- Toggle 2: Lục xung & hình hại -->
+<label class="flex items-start justify-between gap-3 cursor-pointer group">
+<div class="flex flex-col">
+<span class="text-xs font-medium text-ink group-hover:text-seal-red transition-colors">Tránh Xung Tuổi Thân</span>
+<span class="text-[10px] text-ink-secondary">Loại trừ địa chi phạm Lục Xung, Tứ Hành Xung (Dần, Tỵ, Hợi)</span>
+</div>
+<div class="relative shrink-0 mt-0.5">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-ink-secondary/20 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-auspicious-jade"></div>
+</div>
+</label>
+<!-- Toggle 3: Ưu tiên cuối tuần -->
+<label class="flex items-start justify-between gap-3 cursor-pointer group">
+<div class="flex flex-col">
+<span class="text-xs font-medium text-ink group-hover:text-seal-red transition-colors">Ưu tiên Thứ 7 &amp; Chủ Nhật</span>
+<span class="text-[10px] text-ink-secondary">Tiện khách mời &amp; đối tác tham dự lễ</span>
+</div>
+<div class="relative shrink-0 mt-0.5">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-ink-secondary/20 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-auspicious-jade"></div>
+</div>
+</label>
+</div>
+<!-- Buttons Actions -->
+<div class="pt-4 flex flex-col gap-2">
+<button class="w-full py-2.5 rounded-lg bg-seal-red hover:bg-seal-red/90 text-on-primary font-bold text-xs tracking-wider uppercase transition-all shadow-[0_4px_12px_rgba(180,35,42,0.25)] active:scale-[0.98] flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">filter_alt</span>
+                  Áp Dụng Bộ Lọc Trạch Cát
+                </button>
+<button class="w-full py-2 rounded-lg text-ink-secondary hover:text-ink text-xs font-medium transition-colors text-center hover:bg-surface-subtle" type="button">
+                  Đặt Lại Tiêu Chuẩn Mặc Định
+                </button>
+</div>
+</div>
+</div>
+</aside>
+<!-- ================= RIGHT COLUMN: CANDIDATES LIST ================= -->
+<main class="lg:col-span-8 xl:col-span-8 flex flex-col gap-6">
+<!-- SUMMARY & INSIGHT BANNER -->
+<div class="bg-surface rounded-xl p-5 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center justify-center w-2 h-2 rounded-full bg-auspicious-jade"></span>
+<span class="font-headline font-bold text-sm text-ink">Kết Quả Phân Tích Thần Số Điển Khảo</span>
+</div>
+<p class="text-xs text-ink-secondary">
+                Tìm thấy <span class="font-bold text-auspicious-jade">9 ngày cát lợi</span> · Đã tinh lọc loại bỏ <span class="font-bold text-seal-red">14 ngày</span> phạm đại kỵ &amp; hình hại bản mệnh.
+              </p>
+</div>
+<!-- Sort Controls & Compare status badge -->
+<div class="flex items-center gap-3 shrink-0 flex-wrap">
+<div class="flex items-center gap-1.5 px-3 py-1.5 bg-surface-subtle rounded-lg text-xs">
+<span class="text-ink-secondary text-[11px]">Sắp xếp:</span>
+<select class="bg-transparent font-semibold text-ink focus:outline-none cursor-pointer">
+<option selected="">Điểm Trạch Cát cao nhất</option>
+<option>Gần nhất theo thời gian</option>
+<option>Hợp phong thủy bản mệnh</option>
+</select>
+</div>
+<a class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-warm-amber/15 text-warm-amber text-xs font-semibold hover:bg-warm-amber/25 transition-colors" href="#bang-so-sanh">
+<span class="material-symbols-outlined text-[15px]">compare_arrows</span>
+<span>Ghim so sánh: <strong>2</strong></span>
+</a>
+</div>
+</div>
+<!-- ================= CANDIDATE CARD #1 (TOP PICK - ĐẠI CÁT ĐỈNH CẤP) ================= -->
+<article class="bg-surface rounded-xl p-6 shadow-xl relative overflow-hidden transition-all duration-300">
+<!-- Accent Top Seal Ribbon -->
+<div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-seal-red via-imperial-gold to-seal-red"></div>
+<!-- Ambient Watermark SVG Stamp -->
+<div class="absolute -right-8 -bottom-8 pointer-events-none opacity-5 w-52 h-52">
+<svg class="w-full h-full text-seal-red" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="none" r="45" stroke="currentColor" stroke-width="4"></circle>
+<circle cx="50" cy="50" fill="none" r="38" stroke="currentColor" stroke-dasharray="3,3" stroke-width="1"></circle>
+<text fill="currentColor" font-family="'Noto Serif', serif" font-size="22" font-weight="bold" text-anchor="middle" x="50" y="55">ĐẠI CÁT</text>
+</svg>
+</div>
+<!-- Header of Card #1 -->
+<div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 pb-5">
+<div class="space-y-1.5">
+<div class="flex flex-wrap items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded bg-seal-red text-on-primary text-[10px] font-bold tracking-wider uppercase shadow-sm">
+<span class="text-imperial-gold">★</span> #1 ĐẠI CÁT ĐỈNH CẤP
+                  </span>
+<span class="text-xs text-auspicious-jade font-semibold bg-auspicious-jade/10 px-2 py-0.5 rounded flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">verified</span> Hợp Tuổi Tuyệt Đối 100%
+                  </span>
+<span class="text-xs text-ink-secondary bg-surface-subtle px-2 py-0.5 rounded font-medium">Cuối tuần</span>
+</div>
+<div class="pt-1">
+<h3 class="font-headline font-bold text-xl sm:text-2xl text-ink">
+                    Thứ Bảy, ngày 12 tháng 12 năm 2026
+                  </h3>
+<div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink-secondary font-headline pt-1">
+<span class="text-seal-red font-semibold">Âm lịch: Ngày 04 tháng 11 năm Bính Ngọ</span>
+<span class="text-imperial-gold font-serif">✦</span>
+<span class="font-medium text-ink">Ngày Canh Thân · Tháng Canh Tý · Năm Bính Ngọ</span>
+</div>
+</div>
+</div>
+<!-- Woodblock Seal Stamp Score Badge -->
+<div class="flex items-center gap-3 shrink-0 self-start">
+<div class="flex flex-col items-center justify-center w-20 h-20 rounded-md bg-seal-red text-on-primary shadow-[0_4px_16px_rgba(180,35,42,0.35)] relative overflow-hidden text-center p-1">
+<div class="w-full h-full flex flex-col items-center justify-center">
+<span class="text-[9px] font-headline font-bold uppercase tracking-widest text-on-primary/80">Điểm Trạch Cát</span>
+<span class="font-headline font-black text-2xl tracking-tight leading-none pt-0.5">9.2</span>
+<span class="text-[9px] font-serif tracking-widest text-imperial-gold font-bold">ĐẠI CÁT</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Tuong Sinh / Harmony Label -->
+<div class="px-3.5 py-2 rounded-lg bg-surface-subtle text-xs text-ink flex items-center gap-2 mb-5">
+<span class="material-symbols-outlined text-[16px] text-auspicious-jade shrink-0">spa</span>
+<span class="leading-relaxed">
+<strong>Bản Mệnh Phân Tích:</strong> Tương hòa Thiên Can (Canh - Nhâm), Tam hợp Địa Chi (Thân - Tý - Thìn), Ngũ hành Kiếm Phong Kim đắc Thủy khí vượng của lệnh tháng Tý sinh dưỡng.
+              </span>
+</div>
+<!-- BẢNG PHÂN TÍCH ĐIỂM MINH BẠCH (Bento-like score components) -->
+<div class="space-y-2 mb-6">
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-semibold text-ink-secondary uppercase tracking-wider">
+                  Minh Chứng Căn Cứ Thuật Số (Điểm Tối Đa 10.0)
+                </span>
+<span class="text-[11px] text-auspicious-jade font-semibold">Khấu trừ phạm kỵ: 0đ</span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2">
+<div class="p-2.5 rounded-lg bg-surface-subtle flex flex-col justify-between">
+<span class="text-[10px] text-ink-secondary">Ngày Căn Bản</span>
+<span class="text-sm font-bold text-ink font-serif pt-1">+5.0 <span class="text-[10px] font-normal text-ink-secondary">/5.0</span></span>
+<span class="text-[9px] text-auspicious-jade truncate">Chuẩn 83 Vụ</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-subtle flex flex-col justify-between">
+<span class="text-[10px] text-ink-secondary">Sao Phòng</span>
+<span class="text-sm font-bold text-auspicious-jade font-serif pt-1">+1.5 đ</span>
+<span class="text-[9px] text-ink-secondary truncate">Nhị Thập Bát Tú</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-subtle flex flex-col justify-between">
+<span class="text-[10px] text-ink-secondary">Trực Khai</span>
+<span class="text-sm font-bold text-auspicious-jade font-serif pt-1">+1.5 đ</span>
+<span class="text-[9px] text-ink-secondary truncate">Khai môn hưng thịnh</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-subtle flex flex-col justify-between">
+<span class="text-[10px] text-ink-secondary">Kim Quỹ</span>
+<span class="text-sm font-bold text-imperial-gold font-serif pt-1">+0.5 đ</span>
+<span class="text-[9px] text-ink-secondary truncate">Hoàng Đạo</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-subtle flex flex-col justify-between">
+<span class="text-[10px] text-ink-secondary">Lộc Khố Tinh</span>
+<span class="text-sm font-bold text-imperial-gold font-serif pt-1">+0.75 đ</span>
+<span class="text-[9px] text-ink-secondary truncate">Cát tinh nạp tài</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-subtle flex flex-col justify-between">
+<span class="text-[10px] text-ink-secondary">Hợp Nhâm Thân</span>
+<span class="text-sm font-bold text-seal-red font-serif pt-1">+0.5 đ</span>
+<span class="text-[9px] text-ink-secondary truncate">Tam hợp hóa tài</span>
+</div>
+</div>
+</div>
+<!-- TỔ HỢP 3 GIỜ HOÀNG ĐẠO ĐẸP NHẤT -->
+<div class="space-y-2 mb-6">
+<span class="text-[11px] font-semibold text-ink-secondary uppercase tracking-wider block">
+                Tam Đại Thời Khắc Hoàng Đạo Thượng Cát
+              </span>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+<!-- Giờ 1 -->
+<div class="p-3 rounded-lg bg-surface-subtle/80 flex items-start gap-3">
+<div class="w-7 h-7 rounded bg-imperial-gold/15 text-imperial-gold flex items-center justify-center shrink-0 mt-0.5">
+<span class="font-headline font-bold text-xs">辰</span>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-bold text-xs text-ink">Giờ Thìn (07:00 – 09:00)</span>
+</div>
+<span class="text-[11px] text-seal-red font-semibold block">Tư Mệnh Hoàng Đạo</span>
+<span class="text-[10px] text-ink-secondary">Lễ dâng hương &amp; Khai môn xuất hành nghinh thần</span>
+</div>
+</div>
+<!-- Giờ 2 -->
+<div class="p-3 rounded-lg bg-surface-subtle/80 flex items-start gap-3">
+<div class="w-7 h-7 rounded bg-auspicious-jade/15 text-auspicious-jade flex items-center justify-center shrink-0 mt-0.5">
+<span class="font-headline font-bold text-xs">巳</span>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-bold text-xs text-ink">Giờ Tỵ (09:00 – 11:00)</span>
+</div>
+<span class="text-[11px] text-auspicious-jade font-semibold block">Thanh Long Hoàng Đạo</span>
+<span class="text-[10px] text-ink-secondary">Nghi thức cắt băng, mở tiệm &amp; đón khách danh dự</span>
+</div>
+</div>
+<!-- Giờ 3 -->
+<div class="p-3 rounded-lg bg-surface-subtle/80 flex items-start gap-3">
+<div class="w-7 h-7 rounded bg-warm-amber/15 text-warm-amber flex items-center justify-center shrink-0 mt-0.5">
+<span class="font-headline font-bold text-xs">申</span>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-bold text-xs text-ink">Giờ Thân (15:00 – 17:00)</span>
+</div>
+<span class="text-[11px] text-warm-amber font-semibold block">Kim Quỹ Hoàng Đạo</span>
+<span class="text-[10px] text-ink-secondary">Khai sổ tài lộc, khế ước &amp; kích hoạt ngân khố</span>
+</div>
+</div>
+</div>
+</div>
+<!-- ACTIONS FOR CARD #1 -->
+<div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<label class="flex items-center gap-2 cursor-pointer text-xs font-semibold text-ink hover:text-seal-red transition-colors">
+<input checked="" class="w-4 h-4 rounded text-seal-red focus:ring-seal-red accent-seal-red" type="checkbox"/>
+<span>Đã ghim đối chiếu so sánh</span>
+</label>
+<div class="flex items-center gap-3">
+<button class="px-3.5 py-2 rounded-lg bg-surface-subtle hover:bg-canvas text-xs font-medium text-ink transition-colors flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[16px] text-ink-secondary">visibility</span>
+<span>Xem 24 Thần Sát</span>
+</button>
+<button class="px-5 py-2.5 rounded-lg bg-seal-red hover:bg-seal-red/90 text-on-primary text-xs font-bold tracking-wide transition-all shadow-[0_4px_14px_rgba(180,35,42,0.3)] active:scale-95 flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-[16px]">celebration</span>
+<span>Lập Kịch Bản Hành Sự Khai Trương</span>
+</button>
+</div>
+</div>
+</article>
+<!-- ================= CANDIDATE CARD #2 (THƯỢNG CÁT NHẬT) ================= -->
+<article class="bg-surface rounded-xl p-6 shadow-md relative overflow-hidden transition-all duration-300">
+<!-- Header of Card #2 -->
+<div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 pb-4">
+<div class="space-y-1.5">
+<div class="flex flex-wrap items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-imperial-gold/20 text-imperial-gold text-[10px] font-bold tracking-wider uppercase">
+                    #2 THƯỢNG CÁT
+                  </span>
+<span class="text-xs text-auspicious-jade font-semibold bg-auspicious-jade/10 px-2 py-0.5 rounded">
+                    Bán Hợp Thân - Tý (95% Thuận)
+                  </span>
+<span class="text-xs text-ink-secondary bg-surface-subtle px-2 py-0.5 rounded">Ngày Giữa Tuần</span>
+</div>
+<div class="pt-1">
+<h3 class="font-headline font-bold text-xl text-ink">
+                    Thứ Tư, ngày 16 tháng 12 năm 2026
+                  </h3>
+<div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink-secondary font-headline pt-0.5">
+<span class="text-seal-red font-semibold">Âm lịch: Ngày 08 tháng 11 năm Bính Ngọ</span>
+<span class="text-imperial-gold font-serif">✦</span>
+<span class="font-medium text-ink">Ngày Giáp Tý · Tháng Canh Tý · Năm Bính Ngọ</span>
+</div>
+</div>
+</div>
+<!-- Score Badge -->
+<div class="flex items-center gap-3 shrink-0 self-start">
+<div class="flex flex-col items-center justify-center w-16 h-16 rounded-md bg-surface-subtle text-ink shadow-sm text-center p-1">
+<span class="text-[8px] font-headline font-bold uppercase tracking-wider text-ink-secondary">Trạch Cát</span>
+<span class="font-headline font-bold text-xl text-imperial-gold leading-none pt-0.5">8.6</span>
+<span class="text-[8px] font-serif tracking-wider font-semibold text-seal-red">THƯỢNG CÁT</span>
+</div>
+</div>
+</div>
+<!-- Score breakdown chips -->
+<div class="flex flex-wrap gap-2 py-2">
+<span class="px-2.5 py-1 rounded bg-surface-subtle text-[11px] font-medium text-ink">Ngày Căn Bản: <strong>+5.0</strong></span>
+<span class="px-2.5 py-1 rounded bg-surface-subtle text-[11px] font-medium text-ink">Sao Vĩ: <strong>+1.2</strong> (Cát lợi kim ngân)</span>
+<span class="px-2.5 py-1 rounded bg-surface-subtle text-[11px] font-medium text-ink">Trực Thành: <strong>+1.2</strong> (Vạn sự thành toại)</span>
+<span class="px-2.5 py-1 rounded bg-surface-subtle text-[11px] font-medium text-ink">Thiên Đức Hoàng Đạo: <strong>+0.5</strong></span>
+<span class="px-2.5 py-1 rounded bg-surface-subtle text-[11px] font-medium text-ink">Tam Hợp Thân - Tý: <strong>+0.7</strong></span>
+</div>
+<!-- Hours line -->
+<div class="pt-3 pb-2 text-xs text-ink flex flex-wrap items-center gap-x-4 gap-y-1">
+<span class="font-semibold text-ink-secondary">3 Giờ Đẹp:</span>
+<span><strong class="text-seal-red">Giờ Mão</strong> (05:00 – 07:00: Ngọc Đường)</span>
+<span class="text-ink-secondary">·</span>
+<span><strong class="text-seal-red">Giờ Ngọ</strong> (11:00 – 13:00: Tư Mệnh)</span>
+<span class="text-ink-secondary">·</span>
+<span><strong class="text-seal-red">Giờ Thân</strong> (15:00 – 17:00: Thanh Long)</span>
+</div>
+<!-- Actions -->
+<div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<label class="flex items-center gap-2 cursor-pointer text-xs font-semibold text-ink hover:text-seal-red transition-colors">
+<input checked="" class="w-4 h-4 rounded text-seal-red focus:ring-seal-red accent-seal-red" type="checkbox"/>
+<span>Đã ghim đối chiếu so sánh</span>
+</label>
+<div class="flex items-center gap-2.5">
+<button class="px-3 py-1.5 rounded-lg bg-surface-subtle hover:bg-canvas text-xs font-medium text-ink transition-colors" type="button">
+                  Chi Tiết Thần Sát
+                </button>
+<button class="px-4 py-1.5 rounded-lg bg-surface-subtle hover:bg-seal-red hover:text-on-primary text-ink text-xs font-semibold tracking-wide transition-all shadow-sm" type="button">
+                  Chọn Ngày Này
+                </button>
+</div>
+</div>
+</article>
+<!-- ================= CANDIDATE CARD #3 (CÁT LỢI NHẬT) ================= -->
+<article class="bg-surface rounded-xl p-6 shadow-sm relative overflow-hidden transition-all duration-300 opacity-95 hover:opacity-100">
+<!-- Header of Card #3 -->
+<div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 pb-3">
+<div class="space-y-1.5">
+<div class="flex flex-wrap items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-subtle text-ink-secondary text-[10px] font-bold tracking-wider uppercase">
+                    #3 CÁT LỢI
+                  </span>
+<span class="text-xs text-warm-amber font-semibold bg-warm-amber/10 px-2 py-0.5 rounded flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">info</span> Xung nhẹ Nạp Âm
+                  </span>
+<span class="text-xs text-ink-secondary bg-surface-subtle px-2 py-0.5 rounded">Chủ Nhật</span>
+</div>
+<div class="pt-1">
+<h3 class="font-headline font-semibold text-lg text-ink">
+                    Chủ Nhật, ngày 20 tháng 12 năm 2026
+                  </h3>
+<div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink-secondary font-headline pt-0.5">
+<span class="text-seal-red font-semibold">Âm lịch: Ngày 12 tháng 11 năm Bính Ngọ</span>
+<span class="text-imperial-gold font-serif">✦</span>
+<span class="font-medium text-ink">Ngày Mậu Thìn · Tháng Canh Tý · Năm Bính Ngọ</span>
+</div>
+</div>
+</div>
+<!-- Score Badge -->
+<div class="flex items-center gap-3 shrink-0 self-start">
+<div class="flex flex-col items-center justify-center w-14 h-14 rounded-md bg-surface-subtle text-ink shadow-sm text-center p-1">
+<span class="font-headline font-bold text-lg text-ink leading-none">7.8</span>
+<span class="text-[8px] font-serif tracking-wider font-semibold text-ink-secondary">CÁT NHẬT</span>
+</div>
+</div>
+</div>
+<!-- Notice note -->
+<div class="p-2.5 rounded bg-warm-amber/10 text-warm-amber text-xs flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-[16px] shrink-0">warning</span>
+<span class="text-[11px] leading-relaxed">
+<strong>Điểm lưu ý:</strong> Ngày Mậu Thìn nạp âm Đại Lâm Mộc có xung khắc nhẹ với Kiếm Phong Kim của gia chủ, cần chú ý chọn đúng giờ Thần Sa vượng Thủy để hóa giải.
+              </span>
+</div>
+<!-- Score breakdown chips -->
+<div class="flex flex-wrap gap-2 py-1">
+<span class="px-2 py-0.5 rounded bg-surface-subtle text-[10px] font-medium text-ink">Căn Bản: <strong>+5.0</strong></span>
+<span class="px-2 py-0.5 rounded bg-surface-subtle text-[10px] font-medium text-ink">Sao Đẩu: <strong>+0.8</strong></span>
+<span class="px-2 py-0.5 rounded bg-surface-subtle text-[10px] font-medium text-ink">Trực Mãn: <strong>+1.0</strong></span>
+<span class="px-2 py-0.5 rounded bg-surface-subtle text-[10px] font-medium text-ink">Thanh Long: <strong>+0.5</strong></span>
+<span class="px-2 py-0.5 rounded bg-surface-subtle text-[10px] font-medium text-ink">Lợi Cuối Tuần: <strong>+0.5</strong></span>
+</div>
+<!-- Actions -->
+<div class="pt-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<label class="flex items-center gap-2 cursor-pointer text-xs font-medium text-ink-secondary hover:text-ink transition-colors">
+<input class="w-4 h-4 rounded text-seal-red focus:ring-seal-red accent-seal-red" type="checkbox"/>
+<span>Chọn so sánh</span>
+</label>
+<button class="px-3.5 py-1.5 rounded-lg bg-surface-subtle hover:bg-canvas text-ink text-xs font-semibold tracking-wide transition-colors" type="button">
+                Chọn Ngày Này
+              </button>
+</div>
+</article>
+</main>
+</div>
+<!-- ================= 3. BẢNG ĐỐI CHIẾU ỨNG VIÊN (COMPARISON TABLE) ================= -->
+<section class="mt-12 bg-surface rounded-2xl p-6 sm:p-8 shadow-xl relative overflow-hidden" id="bang-so-sanh">
+<!-- Top Asian Bamboo Motifs -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6">
+<div class="space-y-1">
+<div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded bg-seal-red/10 text-seal-red text-[11px] font-bold uppercase tracking-wider">
+              Khảo Luận Tương Đối · Điển Pháp Khâm Thiên Giám
+            </div>
+<h2 class="font-headline font-bold text-xl sm:text-2xl text-ink flex items-center gap-2.5">
+              Bảng Đối Chiếu Trọng Điểm Giữa 2 Cát Nhật Đã Ghim
+            </h2>
+<p class="text-xs text-ink-secondary font-headline italic">
+              Minh bạch từng phân số cát hung theo 8 tiêu chí cốt lõi của Ngọc Hạp Thông Thư.
+            </p>
+</div>
+<div class="inline-flex items-center gap-2 bg-surface-subtle px-3 py-1.5 rounded-lg shrink-0 text-xs font-medium text-ink">
+<span class="w-2 h-2 rounded-full bg-seal-red"></span>
+<span>Đối chiếu: <strong>Thứ Bảy 12/12</strong> vs <strong>Thứ Tư 16/12</strong></span>
+</div>
+</div>
+<!-- Comparative Table Content -->
+<div class="overflow-x-auto -mx-6 sm:mx-0">
+<table class="w-full text-left text-xs min-w-[640px]">
+<thead>
+<tr class="bg-surface-subtle/80 text-ink">
+<th class="py-3.5 px-4 font-headline font-bold text-xs uppercase tracking-wider w-1/4">
+                  Tiêu Chí Đối Khảo
+                </th>
+<th class="py-3.5 px-4 w-[37.5%] bg-seal-red/5">
+<div class="flex items-center justify-between">
+<span class="font-headline font-bold text-sm text-seal-red flex items-center gap-1.5">
+<span class="text-xs">★</span> Ứng Viên 1: Thứ Bảy 12/12
+                    </span>
+<span class="px-2 py-0.5 rounded bg-seal-red text-on-primary text-[10px] font-bold">9.2 / 10</span>
+</div>
+</th>
+<th class="py-3.5 px-4 w-[37.5%]">
+<div class="flex items-center justify-between">
+<span class="font-headline font-bold text-sm text-ink flex items-center gap-1.5">
+                      Ứng Viên 2: Thứ Tư 16/12
+                    </span>
+<span class="px-2 py-0.5 rounded bg-imperial-gold/20 text-imperial-gold text-[10px] font-bold">8.6 / 10</span>
+</div>
+</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-subtle">
+<!-- Hàng 1: Điểm tổng Trạch Cát -->
+<tr class="hover:bg-surface-subtle/40 transition-colors">
+<td class="py-3.5 px-4 font-semibold text-ink flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-seal-red">military_tech</span>
+                  1. Điểm Tổng Trạch Cát
+                </td>
+<td class="py-3.5 px-4 bg-seal-red/5 font-bold text-seal-red">
+                  9.2 / 10 · ĐẠI CÁT VƯỢT TRỘI
+                  <span class="block text-[10px] font-normal text-ink-secondary pt-0.5">Xác suất thành toại mưu sự đạt ngưỡng tối đa</span>
+</td>
+<td class="py-3.5 px-4 font-semibold text-imperial-gold">
+                  8.6 / 10 · THƯỢNG CÁT
+                  <span class="block text-[10px] font-normal text-ink-secondary pt-0.5">Cát tường hanh thông, ít yếu tố nghịch cảnh</span>
+</td>
+</tr>
+<!-- Hàng 2: Điểm gốc 83 vụ Ngọc Hạp -->
+<tr class="hover:bg-surface-subtle/40 transition-colors">
+<td class="py-3.5 px-4 font-semibold text-ink flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-imperial-gold">menu_book</span>
+                  2. Điểm Gốc 83 Vụ Khai Thị
+                </td>
+<td class="py-3.5 px-4 bg-seal-red/5">
+<span class="font-bold text-auspicious-jade">+5.0 / 5.0</span> — Khai thị hỷ Khai nhật (Đại Cát)
+                </td>
+<td class="py-3.5 px-4">
+<span class="font-bold text-auspicious-jade">+5.0 / 5.0</span> — Khai thị hỷ Thành nhật (Đại Cát)
+                </td>
+</tr>
+<!-- Hàng 3: Nhị Thập Bát Tú -->
+<tr class="hover:bg-surface-subtle/40 transition-colors">
+<td class="py-3.5 px-4 font-semibold text-ink flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-auspicious-jade">stars</span>
+                  3. Nhị Thập Bát Tú
+                </td>
+<td class="py-3.5 px-4 bg-seal-red/5">
+<strong class="text-ink">Sao Phòng (+1.5đ):</strong> Phòng tú tạo tác cực vượng khởi sự buôn bán, kinh doanh phát triển bền vững.
+                </td>
+<td class="py-3.5 px-4">
+<strong class="text-ink">Sao Vĩ (+1.2đ):</strong> Cát lợi kim ngân, tài khố dồi dào, lợi cho việc lưu thông vốn.
+                </td>
+</tr>
+<!-- Hàng 4: 12 Trực Tiết Khí -->
+<tr class="hover:bg-surface-subtle/40 transition-colors">
+<td class="py-3.5 px-4 font-semibold text-ink flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-ink-secondary">nest_clock_farsight_analog</span>
+                  4. Thập Nhị Trực
+                </td>
+<td class="py-3.5 px-4 bg-seal-red/5">
+<strong class="text-ink">Trực Khai (+1.5đ):</strong> Ý nghĩa mở mang đại đạo, khai môn đón thần tài, vạn khách quy tụ.
+                </td>
+<td class="py-3.5 px-4">
+<strong class="text-ink">Trực Thành (+1.2đ):</strong> Thành tựu vạn vật, hoàn tất mưu tính, hợp đồng hanh thông.
+                </td>
+</tr>
+<!-- Hàng 5: Thần Sát Cát Tinh nổi bật -->
+<tr class="hover:bg-surface-subtle/40 transition-colors">
+<td class="py-3.5 px-4 font-semibold text-ink flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-warm-amber">flare</span>
+                  5. Thần Sát Cát Tinh Nổi Bật
+                </td>
+<td class="py-3.5 px-4 bg-seal-red/5 text-ink">
+                  Kim Quỹ Hoàng Đạo, Phúc Sinh, Nguyệt Đức Hợp, Lộc Khố Tinh
+                </td>
+<td class="py-3.5 px-4 text-ink">
+                  Thiên Đức Hoàng Đạo, Tuế Đức, Tam Hợp, Hoàng Ân
+                </td>
+</tr>
+<!-- Hàng 6: Độ hợp tuổi Nhâm Thân 1992 -->
+<tr class="hover:bg-surface-subtle/40 transition-colors">
+<td class="py-3.5 px-4 font-semibold text-ink flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-seal-red">fingerprint</span>
+                  6. Hợp Mệnh Nhâm Thân (1992)
+                </td>
+<td class="py-3.5 px-4 bg-seal-red/5">
+<span class="font-bold text-auspicious-jade">100% Thuận:</span> Đồng chi Thân, Thiên Can tương sinh, Thân Tý Thìn Tam Hợp cục.
+                </td>
+<td class="py-3.5 px-4">
+<span class="font-bold text-ink">95% Thuận:</span> Tý Thân Bán Hợp Thủy cục, Cung Cấn Thổ tương hỗ không xung khắc.
+                </td>
+</tr>
+<!-- Hàng 7: Thuận tiện thực tế & Khách mời -->
+<tr class="hover:bg-surface-subtle/40 transition-colors">
+<td class="py-3.5 px-4 font-semibold text-ink flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-ink-secondary">groups</span>
+                  7. Thuận Tiện Thực Tế &amp; Khách Mời
+                </td>
+<td class="py-3.5 px-4 bg-seal-red/5 font-medium text-ink">
+<span class="inline-flex items-center gap-1 text-auspicious-jade font-semibold">✓ Thứ Bảy:</span> Rất thuận lợi mời đối tác, quan khách, tạo hiệu ứng đông đúc.
+                </td>
+<td class="py-3.5 px-4 font-medium text-ink-secondary">
+<span>Thứ Tư (Giữa tuần):</span> Cần cân nhắc lịch trình quan khách bận công vụ, nên tinh gọn nghi thức.
+                </td>
+</tr>
+<!-- Hàng 8: Kết luận & Khuyến nghị Khởi sự -->
+<tr class="bg-surface-subtle/30 font-semibold">
+<td class="py-4 px-4 font-bold text-ink flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-seal-red">verified</span>
+                  8. Khuyến Nghị Trạch Cát
+                </td>
+<td class="py-4 px-4 bg-seal-red/10 text-seal-red">
+                  Khuyên Dùng Ưu Tiên Số 1: Tối ưu cho lễ khai trương quy mô lớn, ra mắt thương hiệu và tiếp đón đối tác ngoại giao.
+                </td>
+<td class="py-4 px-4 text-ink">
+                  Phương Án Dự Phòng Cao Cấp: Tối ưu cho việc ký kết hợp đồng trọng điểm &amp; kích hoạt kênh bán lẻ trực tuyến.
+                </td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Action Footer under table -->
+<div class="mt-6 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+<button class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-subtle hover:bg-canvas text-xs font-semibold text-ink transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">print</span>
+            In Bảng So Sánh Đối Khảo
+          </button>
+<button class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3 rounded-lg bg-seal-red hover:bg-seal-red/90 text-on-primary font-bold text-xs tracking-wider uppercase transition-all shadow-[0_4px_16px_rgba(180,35,42,0.35)] active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px]">workspace_premium</span>
+            Chốt Chọn Thứ Bảy 12/12 &amp; Xuất Sớ Trạch Cát
+          </button>
+</div>
+</section>
+</div>
+</div>
+</div></main><footer class="w-full bg-surface-subtle py-16"><div class="max-w-7xl mx-auto px-6 lg:px-12"><div class="grid grid-cols-1 md:grid-cols-12 gap-12 pb-12"><div class="md:col-span-5 flex flex-col gap-4"><div class="flex items-center gap-3"><div class="w-7 h-7 rounded-sm bg-seal-red flex items-center justify-center"><span class="font-headline text-on-primary text-xs font-bold">CÁT</span></div><span class="font-headline font-bold text-base text-ink tracking-wide">NGỌC HẠP TRẠCH CÁT</span></div><p class="text-sm text-ink-secondary leading-relaxed font-headline italic">Kế thừa điển tịch Ngọc Hạp Thông Thư &amp; Lịch Pháp Cung Đình. Hệ chuẩn trạch nhật cát hung định vị sự nghiệp, gia đạo và đại sự khởi đầu theo thiên đạo và nhân tâm.</p><div class="flex items-center gap-2 pt-2"><span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-semibold tracking-wider bg-auspicious-jade/10 text-auspicious-jade uppercase">Đại Cát Thuật Khảo</span><span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-semibold tracking-wider bg-imperial-gold/15 text-imperial-gold uppercase">Hoàng Đạo Chân Truyền</span></div></div><div class="md:col-span-4 flex flex-col gap-3"><span class="text-xs font-semibold text-ink uppercase tracking-widest font-headline">Phân Mục Điển Khảo</span><ul class="flex flex-col gap-2.5 text-sm text-ink-secondary"><li class="hover:text-seal-red transition-colors"><a data-path="lich-van-nien" href="#">Lịch Vạn Niên</a></li><li class="hover:text-seal-red transition-colors"><a data-path="tra-cuu-83-vu" href="#">83 Tiêu Loại Khởi Sự</a></li><li class="hover:text-seal-red transition-colors"><a data-path="bat-trach-khi-tiet" href="#">Bát Trạch Khí Tiết</a></li><li class="hover:text-seal-red transition-colors"><a data-path="ban-menh-trach-thuong" href="#">Bản Mệnh Trạch Thương</a></li></ul></div><div class="md:col-span-3 flex flex-col gap-3"><span class="text-xs font-semibold text-ink uppercase tracking-widest font-headline">Học Thuật Sở Đắc</span><p class="text-xs text-ink-secondary leading-relaxed font-body">Ứng dụng chuẩn số hóa bảo lưu tri thức lịch pháp cổ thư, giải thuật số hóa lịch Tiết khí và Can Chi chính trực, hỗ trợ chọn ngày lành khởi công an cư, hôn thú, tế lễ.</p></div></div><div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-ink-secondary"><p>© 2024 Ngọc Hạp Trạch Cát. Bảo lưu toàn bộ học thuật quyền &amp; bản quyền kiến trúc số.</p><p class="font-headline italic text-ink-secondary/80">Thời không tuần hoàn · Nhân hòa vạn sự thành</p></div></div></footer></body></html>

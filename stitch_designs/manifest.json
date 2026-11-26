@@ -1,0 +1,39 @@
+{
+  "project_id": "13578180318468790105",
+  "project_url": "https://stitch.withgoogle.com/projects/13578180318468790105",
+  "design_system_asset": "assets/12826953712275841203",
+  "screens": {
+    "screen_1_dashboard": {
+      "index": 1,
+      "title": "Trang chủ & Lịch Vạn Niên Heatmap",
+      "screen_name": "projects/13578180318468790105/screens/60ec6541f9a64999990ad2c4ec2503c6",
+      "screen_id": "60ec6541f9a64999990ad2c4ec2503c6",
+      "png_path": "C:/Users/ChienTV/.gemini/antigravity/brain/87d9bff7-6de2-4551-8687-2e82c187d611/screen_1_dashboard.png",
+      "html_path": "C:/Users/ChienTV/.gemini/antigravity/scratch/ngoc-hap-trach-cat/stitch_designs/screen_1_dashboard.html"
+    },
+    "screen_2_search_83_vu": {
+      "index": 2,
+      "title": "Tra cứu Chuyên sâu 83 Vụ & So sánh Ngày",
+      "screen_name": "projects/13578180318468790105/screens/212d40adf88b48e2b0571cf8481d6df3",
+      "screen_id": "212d40adf88b48e2b0571cf8481d6df3",
+      "png_path": "C:/Users/ChienTV/.gemini/antigravity/brain/87d9bff7-6de2-4551-8687-2e82c187d611/screen_2_search_83_vu.png",
+      "html_path": "C:/Users/ChienTV/.gemini/antigravity/scratch/ngoc-hap-trach-cat/stitch_designs/screen_2_search_83_vu.html"
+    },
+    "screen_3_action_plan": {
+      "index": 3,
+      "title": "Chi tiết Kịch bản Hành sự Trong Ngày & Phiếu Trạch Cát",
+      "screen_name": "projects/13578180318468790105/screens/88afbe96b6f64df09528de90faf92c96",
+      "screen_id": "88afbe96b6f64df09528de90faf92c96",
+      "png_path": "C:/Users/ChienTV/.gemini/antigravity/brain/87d9bff7-6de2-4551-8687-2e82c187d611/screen_3_action_plan.png",
+      "html_path": "C:/Users/ChienTV/.gemini/antigravity/scratch/ngoc-hap-trach-cat/stitch_designs/screen_3_action_plan.html"
+    },
+    "screen_4_precheck_age": {
+      "index": 4,
+      "title": "Thẩm định Tuổi Đại sự (Tam Tai – Kim Lâu – Hoang Ốc & Mượn tuổi)",
+      "screen_name": "projects/13578180318468790105/screens/8a0c157afdaf4ae69bf22c5dd7248c6a",
+      "screen_id": "8a0c157afdaf4ae69bf22c5dd7248c6a",
+      "png_path": "C:/Users/ChienTV/.gemini/antigravity/brain/87d9bff7-6de2-4551-8687-2e82c187d611/screen_4_precheck_age.png",
+      "html_path": "C:/Users/ChienTV/.gemini/antigravity/scratch/ngoc-hap-trach-cat/stitch_designs/screen_4_precheck_age.html"
+    }
+  }
+}

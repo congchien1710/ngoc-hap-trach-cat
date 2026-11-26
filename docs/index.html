@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Xem Ngày Tốt — Ngọc Hạp Trạch Cát</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', '"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
+            body: ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', '"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="./css/oriental.css?v=7" />
+</head>
+<body class="bg-[#f5f5f7] font-sans text-[#1d1d1f] antialiased selection:bg-[#0071e3] selection:text-white min-h-screen flex flex-col">
+
+  <!-- Full-Width Frosted Glass Apple Header with Workspace Segmented Switcher -->
+  <header class="no-print apple-nav fixed top-0 left-0 right-0 z-40 border-b border-black/[0.07]">
+    <div class="w-full h-14 px-5 sm:px-10 lg:px-16 xl:px-20 flex items-center justify-between gap-4">
+      <!-- Brand -->
+      <button type="button" data-nav-view="finder" class="flex items-center gap-2.5 shrink-0 text-left hover:opacity-85 transition-opacity cursor-pointer">
+        <span class="w-8 h-8 rounded-[10px] bg-gradient-to-br from-[#0071e3] to-[#2997ff] text-white flex items-center justify-center shadow-xs">
+          <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="3" />
+            <path d="M16 2v4M8 2v4M3 10h18" />
+          </svg>
+        </span>
+        <div>
+          <div class="text-sm font-semibold tracking-tight text-[#1d1d1f] leading-none">Xem Ngày Tốt</div>
+          <div class="text-[11px] text-[#6e6e73] mt-0.5 leading-none">Ngọc Hạp 83 Vụ</div>
+        </div>
+      </button>
+
+      <!-- Desktop Center Segmented Switcher -->
+      <nav class="hidden md:inline-flex items-center rounded-full bg-[#e8e8ed]/85 p-1 border border-black/[0.04]" aria-label="Chế độ xem">
+        <button type="button" data-nav-view="finder" class="nav-mode-btn px-4 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition-all cursor-pointer bg-white text-[#1d1d1f] shadow-xs">
+          Tìm ngày tốt
+        </button>
+        <button type="button" data-nav-view="calendar" class="nav-mode-btn px-4 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition-all cursor-pointer text-[#6e6e73] hover:text-[#1d1d1f]">
+          Lịch Vạn Niên
+        </button>
+        <button type="button" data-nav-view="precheck" class="nav-mode-btn px-4 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition-all cursor-pointer text-[#6e6e73] hover:text-[#1d1d1f]">
+          Kiểm tra tuổi &amp; Hợp mệnh
+        </button>
+      </nav>
+
+      <!-- Right Action Pills -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button type="button" id="open-saved-drawer-btn" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#e8e8ed] hover:bg-[#dcdce2] text-xs font-medium text-[#1d1d1f] transition-colors cursor-pointer whitespace-nowrap">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z" />
+          </svg>
+          <span class="hidden sm:inline">Đã lưu</span>
+          <span id="nav-events-badge" class="hidden px-1.5 py-0.5 rounded-full bg-[#0071e3] text-white text-[10px] font-semibold leading-none tabular-nums">0</span>
+        </button>
+
+        <button type="button" id="open-profile-drawer-btn" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1d1d1f] hover:bg-[#333336] text-xs font-medium text-white transition-colors cursor-pointer whitespace-nowrap">
+          <span class="w-2 h-2 rounded-full bg-[#30d158] shrink-0"></span>
+          <span id="header-profile-pill" class="tabular-nums">Tuổi: 1992</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Mode Bar -->
+    <div class="md:hidden border-t border-black/[0.05] px-4 py-2 flex items-center gap-1.5 overflow-x-auto bg-white/80">
+      <button type="button" data-nav-view="finder" class="nav-mode-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap bg-white text-[#1d1d1f] shadow-xs cursor-pointer">
+        Tìm ngày tốt
+      </button>
+      <button type="button" data-nav-view="calendar" class="nav-mode-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap text-[#6e6e73] cursor-pointer">
+        Lịch Vạn Niên
+      </button>
+      <button type="button" data-nav-view="precheck" class="nav-mode-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap text-[#6e6e73] cursor-pointer">
+        Kiểm tra tuổi
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Workspace Container -->
+  <main class="w-full pt-[98px] md:pt-14 flex-1">
+    <!-- VIEW 1: FINDER (Today Ribbon + Guided 3-Step Configurator + Spotlight Results + Discovery Strip) -->
+    <div id="view-finder" class="w-full">
+      <section id="chon-viec" class="w-full apple-hero-bg py-8 sm:py-12 border-b border-black/[0.06]">
+        <div class="w-full px-5 sm:px-10 lg:px-16 xl:px-20 space-y-8">
+          <div id="today-ribbon-mount"></div>
+          <div id="hero-section-mount"></div>
+        </div>
+      </section>
+
+      <section id="ket-qua" class="w-full bg-[#f5f5f7] py-10 sm:py-14">
+        <div class="w-full px-5 sm:px-10 lg:px-16 xl:px-20 space-y-12">
+          <div id="results-section-mount"></div>
+
+          <!-- Two Clean Cross-Navigation Bento Cards -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 pt-4">
+            <button type="button" data-jump-view="calendar" class="apple-card apple-card-hover rounded-[28px] p-6 sm:p-8 text-left flex items-center justify-between gap-6 cursor-pointer group">
+              <div class="flex items-start gap-4">
+                <span class="w-12 h-12 rounded-2xl bg-[#eff6ff] text-[#0071e3] flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[24px]">calendar_view_month</span>
+                </span>
+                <div>
+                  <div class="text-base sm:text-lg font-semibold text-[#1d1d1f] group-hover:text-[#0071e3] transition-colors">Xem toàn bộ tháng trên Lịch Vạn Niên</div>
+                  <p class="text-xs sm:text-sm text-[#6e6e73] mt-1 leading-relaxed">Theo dõi điểm tốt/xấu từng ngày theo màu sắc, ngày Mùng 1, ngày Rằm và chuyển đổi 24 Tiết Khí.</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-[#6e6e73] group-hover:text-[#0071e3] group-hover:translate-x-1 transition-all shrink-0">arrow_forward</span>
+            </button>
+
+            <button type="button" data-jump-view="precheck" class="apple-card apple-card-hover rounded-[28px] p-6 sm:p-8 text-left flex items-center justify-between gap-6 cursor-pointer group">
+              <div class="flex items-start gap-4">
+                <span class="w-12 h-12 rounded-2xl bg-[#ecfdf5] text-[#16a34a] flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[24px]">verified_user</span>
+                </span>
+                <div>
+                  <div class="text-base sm:text-lg font-semibold text-[#1d1d1f] group-hover:text-[#0071e3] transition-colors">Kiểm tra Tam Tai, Kim Lâu, Hoang Ốc &amp; Hợp tuổi</div>
+                  <p class="text-xs sm:text-sm text-[#6e6e73] mt-1 leading-relaxed">Xem gia chủ có hợp tự đứng tên làm nhà trong năm, gợi ý tuổi mượn đẹp hoặc đối chiếu hợp tuổi 2 người.</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-[#6e6e73] group-hover:text-[#0071e3] group-hover:translate-x-1 transition-all shrink-0">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- VIEW 2: MONTHLY LUNAR-SOLAR CALENDAR -->
+    <section id="view-calendar" class="hidden w-full bg-[#f5f5f7] py-10 sm:py-14 min-h-[calc(100vh-140px)]">
+      <div id="calendar-section-mount" class="w-full px-5 sm:px-10 lg:px-16 xl:px-20"></div>
+    </section>
+
+    <!-- VIEW 3: AGE & COMPATIBILITY EXPLORER -->
+    <section id="view-precheck" class="hidden w-full bg-[#f5f5f7] py-10 sm:py-14 min-h-[calc(100vh-140px)]">
+      <div id="precheck-section-mount" class="w-full px-5 sm:px-10 lg:px-16 xl:px-20"></div>
+    </section>
+  </main>
+
+  <!-- Minimal Full-Width Apple Footer (extra bottom padding clears floating compare dock) -->
+  <footer class="no-print w-full bg-white border-t border-black/[0.06] pt-7 pb-24 sm:pb-24">
+    <div class="w-full px-5 sm:px-10 lg:px-16 xl:px-20 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#6e6e73]">
+      <span>Xem Ngày Tốt · Hệ thống tra cứu 83 Vụ Ngọc Hạp Thông Thư &amp; Lịch Âm Dương Việt Nam (UTC+7).</span>
+      <span>Thông tin mang tính tham khảo văn hóa truyền thống.</span>
+    </div>
+  </footer>
+
+  <!-- Floating Compare Glass Dock -->
+  <div id="floating-compare-dock" class="no-print hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-40 px-4 w-full max-w-2xl pointer-events-none"></div>
+
+  <!-- Modal 1: In-Day Action Plan Sheet -->
+  <div id="action-sheet-modal" class="hidden fixed inset-0 z-50 apple-sheet-backdrop flex items-center justify-center p-0 sm:p-6 overflow-y-auto" role="dialog" aria-modal="true" aria-label="Kế hoạch ngày tốt">
+    <div id="action-sheet-panel" class="apple-scroll w-full max-w-4xl bg-white sm:rounded-[32px] shadow-2xl max-h-screen sm:max-h-[92vh] overflow-y-auto relative"></div>
+  </div>
+
+  <!-- Modal 2: All 83 Affairs Spotlight Picker -->
+  <div id="all-affairs-modal" class="hidden fixed inset-0 z-50 apple-sheet-backdrop flex items-start justify-center pt-14 sm:pt-24 p-4" role="dialog" aria-modal="true" aria-label="Chọn trong 83 vụ việc">
+    <div id="all-affairs-panel" class="w-full max-w-3xl bg-white rounded-[28px] shadow-2xl overflow-hidden border border-black/[0.06]"></div>
+  </div>
+
+  <!-- Modal 3: Profiles & Saved Dates Drawer -->
+  <div id="profiles-drawer-modal" class="hidden fixed inset-0 z-50 apple-sheet-backdrop flex justify-end" role="dialog" aria-modal="true" aria-label="Hồ sơ và ngày đã lưu">
+    <div id="profiles-drawer-panel" class="apple-scroll w-full max-w-xl bg-[#f5f5f7] h-full overflow-y-auto shadow-2xl p-6 sm:p-8"></div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="no-print fixed bottom-6 right-6 z-50 flex flex-col gap-2 max-w-sm pointer-events-none"></div>
+
+  <script>window.NGOC_HAP_STATIC = true;</script>
+  <script type="module" src="./js/app.js?v=7"></script>
+</body>
+</html>

@@ -1,0 +1,240 @@
+/* Flagship Apple.com Full-Width Design System & Print Styles */
+
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    background-color: #f5f5f7;
+    color: #1d1d1f;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Be Vietnam Pro", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.shadow-2xs {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05), 0 0 0 1px rgba(0, 0, 0, 0.03);
+}
+
+.shadow-xs {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.07), 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+/* Frosted Glass Navigation & Docks */
+.apple-nav {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: saturate(180%) blur(22px);
+  -webkit-backdrop-filter: saturate(180%) blur(22px);
+}
+
+.apple-glass-dock {
+  background: rgba(29, 29, 31, 0.9);
+  backdrop-filter: saturate(180%) blur(22px);
+  -webkit-backdrop-filter: saturate(180%) blur(22px);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.22), 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+
+/* Subtle Flagship Hero Mesh */
+.apple-hero-bg {
+  background-color: #fbfbfd;
+  background-image:
+    radial-gradient(ellipse 70% 55% at 12% 0%, rgba(0, 113, 227, 0.075), transparent 65%),
+    radial-gradient(ellipse 65% 50% at 88% 8%, rgba(52, 199, 89, 0.065), transparent 65%),
+    linear-gradient(180deg, #ffffff 0%, #f5f5f7 100%);
+}
+
+/* Layered Elevation Surfaces */
+.apple-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03), 0 1px 2px rgba(0, 0, 0, 0.02);
+  transition: transform 0.25s cubic-bezier(0.25, 0.1, 0.25, 1), box-shadow 0.25s ease, border-color 0.2s ease;
+}
+
+.apple-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.065), 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+.apple-spotlight-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f5fbf7 52%, #eff6ff 100%);
+  border: 1.5px solid rgba(0, 113, 227, 0.24);
+  box-shadow: 0 18px 46px rgba(0, 113, 227, 0.085), 0 2px 8px rgba(0, 0, 0, 0.03);
+  transition: transform 0.25s cubic-bezier(0.25, 0.1, 0.25, 1), box-shadow 0.25s ease;
+}
+
+.apple-spotlight-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 24px 56px rgba(0, 113, 227, 0.12), 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.apple-modal-header-blur {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: saturate(180%) blur(18px);
+  -webkit-backdrop-filter: saturate(180%) blur(18px);
+}
+
+.apple-sheet-backdrop {
+  background: rgba(15, 15, 20, 0.44);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+/* Custom iOS Switch */
+.apple-switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 44px;
+  height: 26px;
+  border-radius: 9999px;
+  background-color: #d2d2d7;
+  transition: background-color 0.22s ease;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.apple-switch::after {
+  content: "";
+  position: absolute;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  transition: transform 0.22s cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+input:checked + .apple-switch {
+  background-color: #0071e3;
+}
+
+input:checked + .apple-switch::after {
+  transform: translateX(18px);
+}
+
+/* Custom Select & Clean Inputs */
+.apple-select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236e6e73' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 34px;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* Explicit Compare Button States (no CDN JIT delay) */
+.btn-compare-idle {
+  background-color: #f5f5f7;
+  color: #1d1d1f;
+}
+.btn-compare-idle:hover {
+  background-color: #e8e8ed;
+}
+
+.btn-compare-active {
+  background-color: #1d1d1f;
+  color: #ffffff;
+}
+.btn-compare-active:hover {
+  background-color: #333336;
+}
+
+/* Remove harsh default focus box on pointer click; keep clean accessible focus-visible */
+.nav-mode-btn:focus {
+  outline: none;
+}
+.nav-mode-btn:focus-visible {
+  box-shadow: 0 0 0 2px #0071e3;
+}
+
+/* macOS Thin Scrollbars inside Modals / Lists */
+.apple-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.apple-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.apple-scroll::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.16);
+  border-radius: 9999px;
+}
+
+.apple-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.28);
+}
+
+/* Details Chevron & Dock Reveal Animation */
+details > summary {
+  list-style: none;
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+details[open] .chevron-rotate {
+  transform: rotate(180deg);
+}
+
+@keyframes dockSlideUp {
+  from {
+    transform: translateY(10px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: dockSlideUp 0.22s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Print Action Plan Styling */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #1d1d1f !important;
+  }
+  .no-print,
+  header,
+  main,
+  footer,
+  #floating-compare-dock,
+  #profiles-drawer-modal,
+  #all-affairs-modal,
+  #toast-container {
+    display: none !important;
+  }
+  #action-sheet-modal {
+    position: static !important;
+    display: block !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+  }
+  #action-sheet-panel {
+    max-width: 100% !important;
+    max-height: none !important;
+    overflow: visible !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+  }
+}

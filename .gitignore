@@ -1,0 +1,18 @@
+# Python & test artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Local personal SQLite database (auto-seeded locally on run.py)
+data/*.db
+data/*.db-*
+*.sqlite
+*.sqlite3
+
+# Editor / OS temp files
+.DS_Store
+Thumbs.db
